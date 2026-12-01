@@ -5,6 +5,7 @@ Parse a BED file and generate some statistics
 """
 # This is the change I have done to prove I can commit a change.
 # This is another change - Ant W
+# And this is a change I have done - Mariam
 
 vcf = "NA12878.trio.sorted.snps.vcf.gz"
 
